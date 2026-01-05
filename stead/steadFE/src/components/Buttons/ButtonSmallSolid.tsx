@@ -1,0 +1,16 @@
+const ButtonSmallSolid = ({ name, action, className = "" }: any) => {
+  return (
+    <button
+      className={
+        "px-6 py-4 rounded text-base text-white bg-[#2b1e0a] " + className
+      }
+      onClick={(e) => {
+        e.preventDefault();
+        action();
+      }}
+    >
+      {name}
+    </button>
+  );
+};
+export default ButtonSmallSolid;

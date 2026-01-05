@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css?family=Inter:400,500,600,700,800,900");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: rgba(18, 18, 18, 0.87);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+#root{
+  height: 100%;
+}
+@layer base {
+  :root {
+    --background: #FBFBFB;
+    --card: #ffffff;
+    --primary: #000521;
+    --secondary: #D7E9F3;
+    --secondary-alt:#FFF2CA;
+    --muted: #F7F5F2;
+    --muted-alt:#808080;
+    --accent: #15F97C;
+    --accent-alt:#008E54;
+    --accent-2:#39ABA3;
+    --destructive: #ff4c4c;
+    --radius: 8px;
+  }
+
+}
+#root {
+  width: 100%;
+}
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+  text-decoration-line: none;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+
+  width: 100%;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
